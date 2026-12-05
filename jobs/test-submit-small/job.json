@@ -1,0 +1,11 @@
+{
+ "job_id": "test-submit-small",
+ "mode": "t2v",
+ "episode": 59,
+ "shot": 1,
+ "prompt": "tiny test prompt for the small-payload path",
+ "width": 704,
+ "height": 1280,
+ "frames": 72,
+ "fps": 24
+}
